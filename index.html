@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>四合一互動跨年神器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🎆</div>
+      <div>
+        <div class="title">四合一互動跨年神器</div>
+        <div class="subtitle">
+          破防文案工廠 / 鐵樹開花倒數 / 到底做了什麼測驗 / 不負責任運勢
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 音樂控制（放在 header 外，最穩） -->
+  <div class="music-control">
+    <button id="musicBtn" aria-label="背景音樂">🔊 播放音樂</button>
+    <audio id="bgm" src="bgm.mp3" loop></audio>
+  </div>
+
+  <!-- ================= MAIN ================= -->
+  <main class="wrap">
+    <!-- Panel 1 -->
+    <section class="tool active" id="tool-1">
+      <h1>🎆 破防文案工廠</h1>
+      <p class="hint">點一下就出一句，笑到你以為自己有對象。</p>
+
+      <div class="card">
+        <div class="result" id="result-1">按下「換一句」開始發瘋。</div>
+        <div class="row">
+          <button class="btn primary" id="btn-1">換一句</button>
+          <button class="btn" id="copy-1">複製</button>
+        </div>
+        <div class="mini" id="mini-1"></div>
+      </div>
+    </section>
+
+    <!-- Panel 2 -->
+    <section class="tool" id="tool-2">
+      <h1>💔 鐵樹開花倒數</h1>
+      <p class="hint">本功能由「玄學 + 亂數 + 自尊心粉碎」共同驅動。</p>
+
+      <div class="card">
+        <div class="result" id="result-2">按下「開始計算」，系統會盡量不說謊。</div>
+        <div class="row">
+          <button class="btn primary" id="btn-2">開始計算</button>
+          <button class="btn" id="copy-2">複製</button>
+        </div>
+        <div class="mini" id="mini-2"></div>
+      </div>
+    </section>
+
+    <!-- Panel 3 -->
+    <section class="tool" id="tool-3">
+      <h1>🤡 到底做了什麼測驗</h1>
+      <p class="hint">不用填資料。因為你也懶得填，我也懶得看。</p>
+
+      <div class="card">
+        <div class="result" id="result-3">按下「開始分析」，讓機器幫你嘴自己。</div>
+        <div class="row">
+          <button class="btn primary" id="btn-3">開始分析</button>
+          <button class="btn" id="copy-3">複製</button>
+        </div>
+        <div class="mini" id="mini-3"></div>
+      </div>
+    </section>
+
+    <!-- Panel 4 -->
+    <section class="tool" id="tool-4">
+      <h1>🧧 2026 不負責任運勢（抽籤版）</h1>
+      <p class="hint">準不準不重要，重要的是你會想分享。</p>
+
+      <div class="card">
+        <div class="result" id="result-4">按下「抽一支」，命運就會開始裝忙。</div>
+        <div class="row">
+          <button class="btn primary" id="btn-4">抽一支</button>
+          <button class="btn" id="copy-4">複製</button>
+        </div>
+        <div class="mini" id="mini-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= TABS ================= -->
+  <nav class="tabs">
+    <button class="tab active" data-target="tool-1">🎆 文案</button>
+    <button class="tab" data-target="tool-2">💔 一眼看不到頭的脫單</button>
+    <button class="tab" data-target="tool-3">🤡 我也不知道我在幹嘛</button>
+    <button class="tab" data-target="tool-4">🧧 不負責運勢</button>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
